@@ -20,7 +20,8 @@ Logistic Regression and K-Nearest Neighbors.
 ├── Images/        # EDA plots and ROC curves
 ├── Presentation/  # project presentation (.pptx)
 ├── tests/         # pytest data-validation suite
-├── examples/      # runnable data-summary script
+├── examples/      # runnable summary / risk-profile scripts
+├── src/           # descriptive analysis helpers (Python)
 ├── Makefile       # setup/test/summary shortcuts
 └── requirements.txt
 ```
@@ -87,12 +88,21 @@ computed from the committed files:
 python examples/data_summary.py
 ```
 
+`examples/risk_profile.py` prints disease rates by chest-pain type,
+exercise-induced angina, and sex, the strongest numeric correlations
+with the target, and the duplicate-row profile of the committed file:
+
+```
+python examples/risk_profile.py
+```
+
 ## Make shortcuts
 
 ```
 make setup    # install dependencies
 make test     # run the data-validation suite
 make summary  # print the data summary
+make profile  # print subgroup disease rates
 ```
 
 ## How to run

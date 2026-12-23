@@ -1,4 +1,4 @@
-.PHONY: setup test summary
+.PHONY: setup test summary profile
 
 setup:
 	pip install -r requirements.txt
@@ -8,3 +8,6 @@ test:
 
 summary:
 	python3 examples/data_summary.py
+
+profile:
+	python3 examples/risk_profile.py
