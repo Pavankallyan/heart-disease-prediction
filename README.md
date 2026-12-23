@@ -72,6 +72,9 @@ positives. ROC curves live in `Images/roc_logistic.png` and `Images/roc_knn.png`
 missing values, binary target, sane clinical ranges, valid model metrics).
 `tests/test_summary.py` covers the example script's helpers (loading, target
 balance, means by target, best-model pick) against the same committed files.
+`tests/test_analysis.py` covers the `src/analysis.py` helpers (subgroup
+disease rates, age bands, feature correlations, duplicate profile,
+per-metric model leaders) on synthetic frames and the committed files.
 Install deps with `pip install -r requirements.txt` and run `pytest tests/`.
 
 ## Examples
