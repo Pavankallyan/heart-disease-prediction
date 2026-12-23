@@ -15,5 +15,11 @@ jobs:
           python-version: "3.11"
       - name: Install dependencies
         run: pip install -r requirements.txt
+      - name: Byte-compile Python sources
+        run: >-
+          python -m py_compile src/analysis.py
+          examples/data_summary.py examples/risk_profile.py
+          tests/test_data.py tests/test_summary.py
+          tests/test_analysis.py tests/test_artifacts.py
       - name: Run data-validation tests
         run: pytest tests/ -q
